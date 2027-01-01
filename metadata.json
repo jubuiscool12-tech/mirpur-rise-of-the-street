@@ -1,0 +1,8 @@
+{
+  "name": "Mirpur: Rise of the Streets",
+  "description": "A playable, 3D open-world game map built from Mirpur OpenStreetMap roads and buildings.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
