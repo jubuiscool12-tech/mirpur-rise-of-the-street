@@ -375,7 +375,7 @@ function buildSmoothTurnCurve(
   if (!usedIntersection) {
     const chord = Math.hypot(dx, dz);
     const ctrlPull = Math.max(
-      isRightTurn ? 2 : 1,
+      isRightTurn ? 1 : 0.5,
       Math.min(13.0, chord * (isRightTurn ? 0.54 : 0.4))
     );
     // Project forward along start heading first on right turns so we don't cut across the oncoming corner
